@@ -15,4 +15,4 @@ cat /output/entry.txt
 
 ## Entry
 
-> I can't come in today — my bed has filed a formal complaint about my attendance record, and HR sided with the bed.
+> Sorry, I can't come in — my body auto-updated overnight and I'm on 2% battery, and my charger is at the office.
